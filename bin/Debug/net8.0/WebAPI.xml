@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>API</name>
+    </assembly>
+    <members>
+        <member name="M:API.Controllers.AuthController.Register(API.DTOs.RegisterDto,System.Threading.CancellationToken)">
+            <summary>
+            Register a user
+            </summary>
+            <param name="dto"></param>
+            <param name="ct"></param>
+            <returns>create new user</returns>
+        </member>
+        <member name="M:API.Controllers.UserController.GetUsers(System.Int32,System.Int32)">
+            <summary>
+            Gets the list of all users
+            </summary>
+            <param name="pageNumber"></param>
+            <param name="pageSize"></param>
+            <returns>The list of users</returns>
+        </member>
+    </members>
+</doc>
